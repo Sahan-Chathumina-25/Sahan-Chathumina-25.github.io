@@ -69,10 +69,9 @@ export function AboutStory() {
               </p>
               <p className="text-base leading-relaxed text-ink/70">
                 My route into technology started with a Diploma in Computer
-                Science and the Mathematics stream at A/L. I&apos;m currently
-                completing a Higher National Diploma in Network Engineering at
-                NIBM alongside a Certificate Course in Web Development at
-                Ideacade Campus.
+                Science. I&apos;m currently completing a Higher National Diploma
+                in Network Engineering at NIBM alongside a Certificate Course in
+                Web Development at Ideacade Campus.
               </p>
               <p className="text-base leading-relaxed text-ink/70">
                 Networking, Linux and cybersecurity research shape how I approach

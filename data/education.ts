@@ -52,34 +52,6 @@ export const education: readonly EducationEntry[] = [
     status: "completed",
     details: ["MS Office, Adobe Photoshop, video editing and graphic design"],
   },
-  {
-    id: "edu-alevel",
-    period: "2023",
-    year: "2023",
-    title: "G.C.E. Advanced Level Examination",
-    institution: "Kegalu Vidyalaya — Mathematics Stream",
-    status: "completed",
-    details: ["Mathematics — S", "ICT — C", "Physics — S"],
-  },
-  {
-    id: "edu-olevel",
-    period: "2020",
-    year: "2020",
-    title: "G.C.E. Ordinary Level Examination",
-    institution: "Kegalu Vidyalaya",
-    status: "completed",
-    details: [
-      "Mathematics — A",
-      "ICT — A",
-      "Art — C",
-      "Geography — C",
-      "Buddhism — B",
-      "Science — C",
-      "English — C",
-      "History — C",
-      "Sinhala — C",
-    ],
-  },
 ];
 
 export const languages = ["English", "Sinhala"] as const;
