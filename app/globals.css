@@ -93,10 +93,10 @@
 }
 
 .section {
-  padding-block: clamp(3.75rem, 7vw, 6rem);
+  padding-block: clamp(2.25rem, 4vw, 3.5rem);
 }
 .section-sm {
-  padding-block: clamp(2.75rem, 5vw, 4.25rem);
+  padding-block: clamp(1.5rem, 3vw, 2.5rem);
 }
 
 /* ============================================================

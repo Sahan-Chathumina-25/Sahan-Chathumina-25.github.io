@@ -7,7 +7,7 @@ export function JourneySection() {
   return (
     <section className="section">
       <div className="container-site">
-        <div className="grid gap-10 border-t border-line pt-14 md:pt-16 lg:grid-cols-12 lg:gap-16">
+        <div className="grid gap-10 border-t border-line pt-10 md:pt-12 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-4">
             <SectionHeading
               eyebrow="Journey"

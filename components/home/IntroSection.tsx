@@ -7,7 +7,7 @@ export function IntroSection() {
   return (
     <section id="introduction" className="section-sm scroll-mt-24">
       <div className="container-site">
-        <div className="grid gap-10 border-t border-line pt-14 md:pt-16 lg:grid-cols-12 lg:gap-16">
+        <div className="grid gap-10 border-t border-line pt-10 md:pt-12 lg:grid-cols-12 lg:gap-16">
           <Reveal className="lg:col-span-5">
             <SectionHeading
               eyebrow="Introduction"
