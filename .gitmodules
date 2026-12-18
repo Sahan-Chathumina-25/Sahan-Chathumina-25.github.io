@@ -1,0 +1,6 @@
+[submodule "Frontend"]
+	path = Frontend
+	url = https://github.com/Sahan-Chathumina-25/sahancs-frontend.git
+[submodule "Backend"]
+	path = Backend
+	url = https://github.com/Sahan-Chathumina-25/sahancs-backend.git
