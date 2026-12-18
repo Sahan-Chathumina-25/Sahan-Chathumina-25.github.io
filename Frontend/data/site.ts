@@ -18,7 +18,7 @@ export const siteConfig = {
   cvHref: "/cv.pdf",
   contactEndpoint:
     process.env.NEXT_PUBLIC_CONTACT_ENDPOINT ??
-    "https://sahan-backend.vercel.app/api/contact",
+    "http://localhost:4000/api/contact",
 } as const;
 
 export const navItems = [

@@ -40,7 +40,7 @@ jobs:
         run: npm run build
         env:
           NEXT_PUBLIC_SITE_URL: https://sahancs.dev
-          NEXT_PUBLIC_CONTACT_ENDPOINT: https://sahan-backend.vercel.app/api/contact
+          NEXT_PUBLIC_CONTACT_ENDPOINT: ${{ secrets.CONTACT_ENDPOINT }}
 
       - name: Configure Pages
         uses: actions/configure-pages@v6
